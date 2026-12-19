@@ -13,7 +13,7 @@ Unbound is a validating, recursive, caching DNS resolver focused on security, pr
 Ansible is an open-source automation and configuration management tool used to manage systems, deploy applications, and enforce consistent configurations across multiple machines. It uses simple, human-readable YAML files called playbooks and operates over SSH without requiring agents on managed nodes.
 
 ## Install PiHole
-***Make sure the servers you are using are set to a static IP. Use the DHCP setting of router or user nmtui/nmcli if using NetworkManager.***
+***Make sure the servers you are using for dns are set to a static IP. You can use the DHCP setting of your router to accomplish this, or use nmtui/nmcli on the dns host if you want to have NetworkManager handle setting the static ip.***
 
 [PiHole Install Docs](https://docs.pi-hole.net/main/basic-install/)
 
