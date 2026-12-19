@@ -1,5 +1,5 @@
 # PiHole-and-Unbound Install on Debian with the help of Ansible
-I will be installing PiHole and Unbound on two of my Debian servers. One primary and one secondary in case of failure. I do not want to end up like Cloudflare... haha kidding. I will use Ansible so that I don't have to go in manually on both servers for the Unbound configuration. I can knock them both out at once.
+I will be installing PiHole and Unbound on two of my Debian servers. One primary and one secondary in case of failure. I will use Ansible so that I don't have to go in manually on both servers for the Unbound configuration. I can knock them both out at once.
 
 <p align="center"><img alt="DNS" src="Pi/debpi.png" height="auto" width="800"></p>
 
