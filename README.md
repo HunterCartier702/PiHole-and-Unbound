@@ -213,10 +213,11 @@ The second should give "NOERROR" plus an IP address in addition to a "ad" in the
 <p align="center"><img alt="DNS" src="Pi/digpass.png" height="auto" width="800"></p>
 
 ## Troubleshooting
-Initially I could not get DNSSEC working. It kept saying my key wasn't secure and so I generated another key. It still continued to fail. So I figured i'd uninstall and start fresh. I then re-installed everything again and this time it worked without any additional steps. This may not have been the best way to find a fix for the issue as I'm sure there was a more efficient way. 
+Initially I could not get DNSSEC working. It kept saying my key wasn't secure and so I generated another key. It still continued to fail. So I figured I'd uninstall and start fresh. I then re-installed everything again and this time it worked without any additional steps. This may not have been the best way to find a fix for the issue as I'm sure there was a more efficient way. 
 ```shell
 # autoremove is used to remove packages that were automatically installed to satisfy dependencies
 # Removing a package removes all packaged data, but leaves usually small (modified) user configuration files behind, in case the remove was an accident. 
 # On the other hand you can get rid of these leftovers by calling purge even on already removed packages
 $ sudo apt purge --autoremove unbound
+# then reinstall
 ```
