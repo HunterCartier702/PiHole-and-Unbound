@@ -30,7 +30,7 @@ After setting your password you can now visit "server_IP/admin" to login for the
 <p align="center"><img alt="DNS" src="Pi/pidashboard.png" height="auto" width="800"></p>
 
 
-***Afterwards make sure to go into your router DNS settings and enter your servers IP***
+***Afterwards make sure to go into your routers DHCP settings and enter your servers IP***
 <p align="center"><img alt="DNS" src="Pi/dnsserver.png" height="auto" width="800"></p>
 
 Test DNS
