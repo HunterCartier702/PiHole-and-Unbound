@@ -17,11 +17,11 @@ Ansible is an open-source automation and configuration management tool used to m
 
 [PiHole Install Docs](https://docs.pi-hole.net/main/basic-install/)
 
-Intsalling is very simple and you can see how to do so via the link above. There are four ways to do so, but this is one way: 
+Installing is very simple and you can see how to do so via the link above. There are four ways to do so, but this is one way: 
 ```shell
 $ curl -sSL https://install.pi-hole.net | bash
 ```
-After running the command it will start the install script and run you through the setup TUI. It is very easy to use and it mostly just selecting simple options. After the setup TUI is done go ahead and change the password so you can log into the browser interface.
+After running the command it will start the install script and run you through the setup TUI. It is very easy to use and it's mostly just selecting the simple options available. After the setup TUI is done go ahead and change the password so you can log into the browser interface.
 ```shell
 $ sudo pihole setpassword <password>
 ```
